@@ -1,0 +1,206 @@
+[
+  {
+    "id": "monstera",
+    "slug": "monstera",
+    "en": {
+      "name": "Monstera deliciosa",
+      "desc": "A forgiving big-leaf plant for a bright corner."
+    },
+    "ar": {
+      "name": "مونستيرا",
+      "desc": "نبتة كبيرة الأوراق ومسامحة، تنفع ركن منوّر."
+    },
+    "price": 480,
+    "category": "plants",
+    "stock": 12,
+    "image": "/products/monstera.svg",
+    "featured": true
+  },
+  {
+    "id": "snake-plant",
+    "slug": "snake-plant",
+    "en": {
+      "name": "Snake plant",
+      "desc": "Survives low light and a forgetful owner."
+    },
+    "ar": {
+      "name": "سانسيفيريا",
+      "desc": "بتعيش في إضاءة قليلة وتتحمل النسيان."
+    },
+    "price": 260,
+    "category": "plants",
+    "stock": 24,
+    "image": "/products/snake-plant.svg",
+    "featured": true
+  },
+  {
+    "id": "fiddle-fig",
+    "slug": "fiddle-fig",
+    "en": {
+      "name": "Fiddle leaf fig",
+      "desc": "Tall statement plant, wants steady light."
+    },
+    "ar": {
+      "name": "فيكس لير ata",
+      "desc": "نبتة طويلة شكلها قوي، عايزة ضوء ثابت."
+    },
+    "price": 620,
+    "category": "plants",
+    "stock": 6,
+    "image": "/products/fiddle-fig.svg",
+    "featured": false
+  },
+  {
+    "id": "pothos",
+    "slug": "pothos",
+    "en": {
+      "name": "Golden pothos",
+      "desc": "Trailing vine that grows almost anywhere."
+    },
+    "ar": {
+      "name": "بوتس",
+      "desc": "نبتة مدلاة بتنمو في أي مكان تقريبًا."
+    },
+    "price": 180,
+    "category": "plants",
+    "stock": 30,
+    "image": "/products/pothos.svg",
+    "featured": false
+  },
+  {
+    "id": "basil",
+    "slug": "basil",
+    "en": {
+      "name": "Sweet basil",
+      "desc": "A kitchen herb you will actually use."
+    },
+    "ar": {
+      "name": "ريحان",
+      "desc": "عشبة مطبخ هتستخدمها فعلاً."
+    },
+    "price": 90,
+    "category": "plants",
+    "stock": 40,
+    "image": "/products/basil.svg",
+    "featured": false
+  },
+  {
+    "id": "terracotta-pot",
+    "slug": "terracotta-pot",
+    "en": {
+      "name": "Terracotta pot 20cm",
+      "desc": "Unglazed clay that lets roots breathe."
+    },
+    "ar": {
+      "name": "أصيص فخار ٢٠ سم",
+      "desc": "فخار غير مزجج بيخلي الجذور تتنفس."
+    },
+    "price": 150,
+    "category": "pots",
+    "stock": 26,
+    "image": "/products/terracotta-pot.svg",
+    "featured": false
+  },
+  {
+    "id": "ceramic-pot",
+    "slug": "ceramic-pot",
+    "en": {
+      "name": "White ceramic pot",
+      "desc": "Matte glaze with a drainage hole and saucer."
+    },
+    "ar": {
+      "name": "أصيص سيراميك أبيض",
+      "desc": "سيراميك مطفي بفتحة تصريف وطبق."
+    },
+    "price": 220,
+    "category": "pots",
+    "stock": 18,
+    "image": "/products/ceramic-pot.svg",
+    "featured": true
+  },
+  {
+    "id": "hanging-pot",
+    "slug": "hanging-pot",
+    "en": {
+      "name": "Hanging pot",
+      "desc": "Rope hanger with a 16cm pot, ready to hang."
+    },
+    "ar": {
+      "name": "أصيص معلق",
+      "desc": "حبل تعليق مع أصيص ١٦ سم، جاهز للتعليق."
+    },
+    "price": 190,
+    "category": "pots",
+    "stock": 14,
+    "image": "/products/hanging-pot.svg",
+    "featured": false
+  },
+  {
+    "id": "potting-mix",
+    "slug": "potting-mix",
+    "en": {
+      "name": "Potting mix 10L",
+      "desc": "Loose mix with perlite, drains well."
+    },
+    "ar": {
+      "name": "تربة زراعة ١٠ لتر",
+      "desc": "خلطة خفيفة مع بيرلايت وتصريف كويس."
+    },
+    "price": 120,
+    "category": "care",
+    "stock": 35,
+    "image": "/products/potting-mix.svg",
+    "featured": false
+  },
+  {
+    "id": "liquid-feed",
+    "slug": "liquid-feed",
+    "en": {
+      "name": "Liquid plant food",
+      "desc": "One cap per litre, every two weeks."
+    },
+    "ar": {
+      "name": "سماد سائل",
+      "desc": "غطا لكل لتر كل أسبوعين."
+    },
+    "price": 140,
+    "category": "care",
+    "stock": 40,
+    "image": "/products/liquid-feed.svg",
+    "featured": false
+  },
+  {
+    "id": "mister",
+    "slug": "mister",
+    "en": {
+      "name": "Plant mister",
+      "desc": "Fine mist spray for humidity lovers."
+    },
+    "ar": {
+      "name": "بخاخ للنبات",
+      "desc": "رشاش ناعم للنباتات اللي بتحب الرطوبة."
+    },
+    "price": 85,
+    "category": "care",
+    "stock": 50,
+    "image": "/products/mister.svg",
+    "featured": false
+  },
+  {
+    "id": "pruning-shears",
+    "slug": "pruning-shears",
+    "en": {
+      "name": "Pruning shears",
+      "desc": "Sharp bypass blades for stems up to 8mm."
+    },
+    "ar": {
+      "name": "مقص تقليم",
+      "desc": "سلاح حاد للسيقان لحد ٨ مم."
+    },
+    "price": 210,
+    "category": "tools",
+    "stock": 16,
+    "image": "/products/pruning-shears.svg",
+    "featured": false
+  }
+]
