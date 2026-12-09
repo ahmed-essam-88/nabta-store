@@ -1,1 +1,25 @@
-[]
+[
+  {
+    "id": "NB-8X8X245",
+    "createdAt": "2026-12-09T14:51:14.150Z",
+    "customer": {
+      "name": "TEST ORDER - delete me",
+      "phone": "01000000000",
+      "address": "test",
+      "city": "Alexandria",
+      "note": "automated check"
+    },
+    "items": [
+      {
+        "slug": "monstera",
+        "name": "Monstera deliciosa",
+        "price": 480,
+        "qty": 1
+      }
+    ],
+    "total": 480,
+    "reference": "TEST-REF-NABTA",
+    "method": "manual-transfer",
+    "status": "pending"
+  }
+]
